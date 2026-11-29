@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.6] - 2026-11-29
+
 ### Updated
 
 - Updated NuGet packages (.NET 10.0.15 servicing wave).
