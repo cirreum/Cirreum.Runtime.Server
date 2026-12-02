@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Updated
+
+- **`Cirreum.Cors`** — `1.0.110` → `1.1.0`. A CORS policy can set `preflightMaxAge`
+  (`Cirreum:Cors:<policy>:preflightMaxAge`, a `TimeSpan`) so browsers cache its preflight
+  response; omitted, behaviour is unchanged.
+
 ## [1.4.6] - 2026-11-29
 
 ### Updated
