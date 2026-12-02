@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.4.7] - 2026-12-02
+
 ### Updated
 
 - **`Cirreum.Cors`** — `1.0.110` → `1.1.0`. A CORS policy can set `preflightMaxAge`
