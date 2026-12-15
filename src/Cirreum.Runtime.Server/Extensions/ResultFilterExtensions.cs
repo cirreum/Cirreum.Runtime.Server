@@ -1,4 +1,4 @@
-﻿namespace Cirreum.Runtime.Extensions;
+﻿namespace Cirreum.Runtime;
 
 using Cirreum.Http.Filters;
 using Microsoft.AspNetCore.Builder;

@@ -6,7 +6,6 @@ using Cirreum.Http.Filters;
 using Cirreum.Logging.Deferred;
 using Cirreum.RemoteServices;
 using Cirreum.Runtime.Diagnostics;
-using Cirreum.Runtime.Extensions;
 using Cirreum.Security;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http.Timeouts;

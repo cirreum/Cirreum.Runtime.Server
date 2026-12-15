@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Breaking
+
+- `ResultFilterExtensions` (`MapApiEndpoints`, `WithResultFilter`) and `DisableResultFilterMetadata` moved
+  from the `Cirreum.Runtime.Extensions` namespace to `Cirreum.Runtime`. `Cirreum.Runtime.Extensions` no
+  longer exists; remove `using` directives for it. See `MIGRATION-v2.md`.
+
+### Added
+
+- The package adds a global using to the consuming application for `Cirreum.Runtime`. It takes
+  effect when the application has `ImplicitUsings` enabled.
+
 ## [1.4.8] - 2026-12-14
 
 ### Updated

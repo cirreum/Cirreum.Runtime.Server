@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/build/">
     <File Path="build/Author.props" />
+    <File Path="build/Cirreum.Runtime.Server.props" />
     <File Path="build/Common.props" />
     <File Path="build/icon.png" />
     <File Path="build/Icon.props" />
@@ -11,6 +12,7 @@
   <Folder Name="/docs/">
     <File Path="docs/BACKLOG.md" />
     <File Path="docs/CHANGELOG.md" />
+    <File Path="docs/MIGRATION-v2.md" />
     <File Path="docs/RELEASE-NOTES-v1.1.0.md" />
     <File Path="docs/RELEASE-NOTES-v1.2.0.md" />
     <File Path="docs/RELEASE-NOTES-v1.3.0.md" />

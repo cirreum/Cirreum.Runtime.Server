@@ -1,0 +1,8 @@
+<Project>
+
+	<!-- Global using for the consuming application. It takes effect when the application has ImplicitUsings enabled. -->
+	<ItemGroup>
+		<Using Include="Cirreum.Runtime" />
+	</ItemGroup>
+
+</Project>

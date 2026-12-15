@@ -1,4 +1,4 @@
-﻿namespace Cirreum.Runtime.Extensions;
+﻿namespace Cirreum.Runtime;
 
 /// <summary>
 /// Marker metadata indicating an endpoint has opted out of the Result-to-HTTP filter.
